@@ -1,0 +1,5 @@
+instance/farmers.db
+*.db
+__pycache__/
+*.pyc
+.env
